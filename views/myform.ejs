@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Upload File</title>
+</head>
+
+<body>
+
+    <h1>File Upload</h1>
+
+<!-- form data server ke /uploadedFile route par jayega -->
+<form action="/uploadedFile" method="POST" enctype="multipart/form-data">
+
+<label>Name:</label>
+<input type="text" name="name" placeholder="enter your name"><br><br>
+
+<label>Select a file:</label>
+<input type="file" name="myFile"  ><br><br>
+
+<button type="submit">Upload</button>
+
+</form>
+
+</body>
+</html>
